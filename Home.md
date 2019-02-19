@@ -10,4 +10,4 @@ Hit '?' to display a help screen with all keyboard shortcuts.
 
 ![Screenshot File Browser](https://github.com/OldPeasant/lyon/blob/doc/file-browser.png)
 
-
+![Screenshot Help Menu](https://github.com/OldPeasant/lyon/blob/doc/help-menu.png)
