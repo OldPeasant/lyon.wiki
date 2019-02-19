@@ -5,4 +5,6 @@ You can navigation by using either the cursor keys or the h-j-k-l keys as used i
 Hit 'v' to view the current file with 'less' or hit 'e' to edit the current file with 'vi'.
 Hit '?' to display a help screen with all keyboard shortcuts.
 
+![Screenshot File Browser](https://github.com/OldPeasant/lyon/blob/doc/file-browser.png)
+
 
